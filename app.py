@@ -50,3 +50,7 @@ def predict():
 
     return jsonify({"prediction":prediction,"risk":risk,"risk_msg":risk_msg}),200
 
+if __name__ == "__main__":
+    app.run(host='0.0.0.0', port=5000)
+
+
